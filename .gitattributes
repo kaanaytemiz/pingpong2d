@@ -1,9 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
 
-# Exclude Unity shader files
-**/*.shader linguist-vendored
-**/*.hlsl linguist-vendored
-
-# Exclude TextMeshPro assets
-Assets/TextMesh Pro/** linguist-generated
+*.shader linguist-vendored
+*.hlsl linguist-vendored
+Assets/TextMesh Pro/Shaders/** linguist-vendored
